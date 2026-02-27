@@ -1,0 +1,49 @@
+GSTR-1 Draft Report
+GSTIN: 27AABCS1234F1Z5
+Filing Period: 02-2026
+Generated on: 27/02/2026 21:53:28
+Total Invoices Processed: 3
+
+Summary For B2B Invoices
+
+GSTIN/UIN of Recipient,Receiver Name,Invoice Number,Invoice date,Invoice Value,Place Of Supply,Reverse Charge,Applicable % of Tax Rate,Invoice Type,E-Commerce GSTIN,Rate,Taxable Value,Cess Amount
+27AADCB2345G1Z3,RAJESH TRADING CO.,INV-2026-0042,27/02/2026,13499.0,27-Maharashtra,N,,Regular,,0.0,2250.0,0
+27AADCB2345G1Z3,RAJESH TRADING CO.,INV-2026-0042,27/02/2026,13499.0,27-Maharashtra,N,,Regular,,5.0,2500.0,0
+27AADCB2345G1Z3,RAJESH TRADING CO.,INV-2026-0042,27/02/2026,13499.0,27-Maharashtra,N,,Regular,,12.0,1800.0,0
+27AADCB2345G1Z3,RAJESH TRADING CO.,INV-2026-0042,27/02/2026,13499.0,27-Maharashtra,N,,Regular,,18.0,5600.0,0
+33BDDCK9876P1Z7,CHENNAI WHOLESALE MART,LP-2026-0198,25/02/2026,21521.0,33-Tamil Nadu,N,,Regular,,0.0,11000.0,0
+33BDDCK9876P1Z7,CHENNAI WHOLESALE MART,LP-2026-0198,25/02/2026,21521.0,33-Tamil Nadu,N,,Regular,,5.0,6500.0,0
+33BDDCK9876P1Z7,CHENNAI WHOLESALE MART,LP-2026-0198,25/02/2026,21521.0,33-Tamil Nadu,N,,Regular,,12.0,3300.0,0
+
+Summary For B2CS (Small Invoices)
+
+Type,Place Of Supply,Applicable % of Tax Rate,Rate,Taxable Value,Cess Amount,E-Commerce GSTIN
+OE,07-Delhi,,5.0,970.0,0,
+OE,07-Delhi,,12.0,220.0,0,
+OE,07-Delhi,,18.0,120.0,0,
+
+Summary For HSN-wise Summary
+
+HSN,Description,UQC,Total Quantity,Total Value,Taxable Value,Integrated Tax Amount,Central Tax Amount,State/UT Tax Amount,Cess Amount
+0402,Amul Butter 500g,NOS,1.0,546.0,520.0,0.0,13.0,13.0,0
+0901,Tata Tea Gold 500g,NOS,1.0,2625.0,2500.0,0.0,62.5,62.5,0
+1006,India Gate Basmati 5kg,NOS,1.0,11000.0,11000.0,0.0,0.0,0.0,0
+1101,Aashirvaad Atta 10kg,NOS,1.0,2250.0,2250.0,0.0,0.0,0.0,0
+1517,Fortune Sunflower Oil 5L,NOS,1.0,6825.0,6500.0,325.0,0.0,0.0,0
+1806,Cadbury Dairy Milk,NOS,1.0,2360.0,2000.0,0.0,180.0,180.0,0
+2103,Kissan Ketchup 500g,NOS,1.0,2016.0,1800.0,0.0,108.0,108.0,0
+2106,Haldiram Bhujia 400g,NOS,1.0,472.5,450.0,0.0,11.25,11.25,0
+2201,Bisleri Water 1L,NOS,1.0,141.6,120.0,0.0,10.8,10.8,0
+3306,Colgate Toothpaste 200g,NOS,1.0,3696.0,3300.0,396.0,0.0,0.0,0
+3401,Dettol Soap 125g,NOS,1.0,246.4,220.0,0.0,13.2,13.2,0
+3402,Surf Excel Detergent 1kg,NOS,1.0,4248.0,3600.0,0.0,324.0,324.0,0
+
+--- End of GSTR-1 Draft ---
+
+Overall Summary
+Total Taxable Value,34260.00
+Total CGST,722.75
+Total SGST,722.75
+Total IGST,721.00
+Total Tax,2166.50
+Total Invoice Value,36426.50
